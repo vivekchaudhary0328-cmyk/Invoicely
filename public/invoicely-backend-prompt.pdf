@@ -1,0 +1,236 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5097 >>
+stream
+0.745 0.094 0.365 rg
+48 800 499 3 re f
+0.165 0.063 0.114 rg
+BT /F2 18 Tf 48 770 Td (Invoicely -- Backend API Build Prompt) Tj ET
+0.490 0.306 0.388 rg
+BT /F1 10 Tf 48 753 Td (Complete PostgreSQL schema, integer-paise math engine, and REST API specification) Tj ET
+0.96 0.82 0.89 RG 0.8 w
+48 740 m 547 740 l S
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 718.0 Td (Build a production-ready REST API backend for "Invoicely", a freelancer invoicing) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 703.5 Td (application, designed to match and persist the exact data model, currency math, and) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 689.0 Td (workflows of the frontend.) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 662.5 Td (Tech Stack & Architecture:) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 646.5 Td (- Runtime & Framework: Node.js + TypeScript \(Express or Fastify\) with Zod request) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 632.0 Td (  validation.) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 617.5 Td (- Database: PostgreSQL \(using Drizzle ORM or Prisma\) with migrations.) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 603.0 Td (- Authentication: JWT or session-based auth \(email + password\) so each freelancer's) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 588.5 Td (  profile, clients, and invoices are isolated per user \(`user_id` ownership check on) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 574.0 Td (  every query and mutation\).) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 547.5 Td (Database Schema \(exact entities & integer-paise money fields\):) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 527.5 Td (1. `business_profiles` \(1-to-1 with `users` -- powers "My Profile" & A4 invoice) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 511.5 Td (headers\):) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 497.0 Td (   - `id`, `user_id` \(unique FK\), `name`, `email`, `phone`, `address`, `gstin`,) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 482.5 Td (     `upi_id`, `bank_name`, `account_number`, `ifsc`, `invoice_prefix` \(default) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 468.0 Td (     `"INV-2026-"`\), `default_tax_rate` \(numeric, default `18`\), `default_notes`,) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 453.5 Td (     `updated_at`) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 435.0 Td (2. `clients`:) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 419.0 Td (   - `id`, `user_id` \(FK\), `name`, `company`, `email`, `phone`, `address`, `gstin`,) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 404.5 Td (     `created_at`, `updated_at`) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 386.0 Td (3. `invoices`:) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 370.0 Td (   - `id`, `user_id` \(FK\), `client_id` \(FK -> `clients.id`, restrict or null-safe delete) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 355.5 Td (     policy\), `number` \(unique per `user_id`\), `date` \(YYYY-MM-DD\), `due_date`) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 341.0 Td (     \(YYYY-MM-DD\), `status` \(`'draft' | 'pending' | 'paid'`\), `tax_rate` \(numeric\),) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 326.5 Td (     `discount_paise` \(BIGINT, >= 0\), `notes`, `paid_at` \(nullable YYYY-MM-DD\),) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 312.0 Td (     `created_at`, `updated_at`) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 293.5 Td (4. `line_items`:) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 277.5 Td (   - `id`, `invoice_id` \(FK -> `invoices.id` ON DELETE CASCADE\), `sort_order` \(INT\),) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 263.0 Td (     `description`, `quantity` \(numeric > 0\), `unit_price_paise` \(BIGINT >= 0\)) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 236.5 Td (Server-Side Business Logic & Math Rules:) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 220.5 Td (- Store and compute all monetary values strictly as integer paise \(BIGINT\) to prevent) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 206.0 Td (  floating-point rounding errors:) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 191.5 Td (  - `line_total_paise = Math.round\(quantity * unit_price_paise\)`) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 177.0 Td (  - `subtotal_paise = sum\(line_total_paise\)`) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 162.5 Td (  - `discount_paise = min\(subtotal_paise, max\(0, discount_paise\)\)`) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 148.0 Td (  - `taxable_paise = subtotal_paise - discount_paise`) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 133.5 Td (  - `tax_paise = Math.round\(\(taxable_paise * tax_rate\) / 100\)`) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 119.0 Td (  - `total_paise = taxable_paise + tax_paise`) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 104.5 Td (- Never trust client-submitted totals; always recompute and return the full `totals`) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 90.0 Td (  breakdown \(`subtotal`, `discount`, `taxable`, `taxRate`, `tax`, `total`\) from) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 75.5 Td (  `line_items` in API responses.) Tj ET
+0.490 0.306 0.388 rg
+BT /F1 8.5 Tf 48 30 Td (Invoicely Prompt Reference  |  Page 1 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 5574 >>
+stream
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 786.0 Td (- Effective Status Rule: compute `effective_status` dynamically as `'overdue'` whenever) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 771.5 Td (  `status === 'pending'` and `due_date < current_date` \(in UTC or user timezone\),) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 757.0 Td (  otherwise return `status`.) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 742.5 Td (- Sequential Invoice Numbering: provide an atomic endpoint/helper that reads) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 728.0 Td (  `invoice_prefix` and existing invoice numbers for that user to suggest and safely) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 713.5 Td (  reserve the next sequential number \(e.g., `INV-2026-005`\), handling unique constraint) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 699.0 Td (  conflicts cleanly.) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 672.5 Td (REST API Endpoints:) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 656.5 Td (- Auth:) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 642.0 Td (  - `POST /api/auth/register`, `POST /api/auth/login`, `POST /api/auth/logout`, `GET) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 627.5 Td (    /api/auth/me`) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 613.0 Td (- Dashboard:) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 598.5 Td (  - `GET /api/dashboard` -> returns aggregated `paid_paise`, `pending_paise`,) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 584.0 Td (    `overdue_paise` totals, `client_count`, and the 5 most recent invoices with computed) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 569.5 Td (    totals and `effective_status`.) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 555.0 Td (- Invoices:) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 540.5 Td (  - `GET /api/invoices?status=all|paid|pending|overdue|draft&q=...` ->) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 526.0 Td (    searchable/filterable list with computed totals, client summary, and filtered sum.) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 511.5 Td (  - `GET /api/invoices/next-number` -> returns next invoice number using the user's) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 497.0 Td (    `invoice_prefix`.) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 482.5 Td (  - `GET /api/invoices/:id` -> returns full invoice, line items, transparent totals) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 468.0 Td (    breakdown, client snapshot/details, and business profile.) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 453.5 Td (  - `POST /api/invoices` -> transactional create of invoice + `line_items`.) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 439.0 Td (  - `PUT /api/invoices/:id` -> transactional update of invoice + replacement of) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 424.5 Td (    `line_items`.) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 410.0 Td (  - `PATCH /api/invoices/:id/status` -> toggle between `'draft' | 'pending' | 'paid'`) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 395.5 Td (    \(auto-sets or clears `paid_at`\).) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 381.0 Td (  - `POST /api/invoices/:id/duplicate` -> clones invoice and line items into a new) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 366.5 Td (    `'draft'` invoice with the next sequential number and today's date \(+14 days due) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 352.0 Td (    date\).) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 337.5 Td (  - `DELETE /api/invoices/:id` -> deletes invoice and cascades `line_items`.) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 323.0 Td (- Clients:) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 308.5 Td (  - `GET /api/clients?q=...` -> returns clients with aggregated `invoice_count`,) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 294.0 Td (    `paid_paise`, and `outstanding_paise` \(pending + overdue\).) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 279.5 Td (  - `POST /api/clients`, `PUT /api/clients/:id`, `DELETE /api/clients/:id`) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 265.0 Td (- My Profile & Backup:) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 250.5 Td (  - `GET /api/profile`, `PUT /api/profile`) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 236.0 Td (  - `GET /api/backup/export` -> returns full JSON snapshot \(`profile`, `clients`,) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 221.5 Td (    `invoices`, `line_items`\) matching the frontend export format.) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 207.0 Td (  - `POST /api/backup/import` -> validates and transactionally restores/imports a JSON) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 192.5 Td (    backup for the authenticated user.) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 166.0 Td (Security, Validation & Dev Experience:) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 150.0 Td (- Validate GSTIN \(15-char alphanumeric uppercase\), IFSC, dates \(`due_date >= date`) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 135.5 Td (  warning/validation\), positive quantities, and non-negative paise amounts via Zod.) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 121.0 Td (- Enforce parameterized queries, strict CORS for the frontend origin, rate limiting on) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 106.5 Td (  auth routes, and consistent JSON error responses \(`{ error, details }`\).) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 92.0 Td (- Include seed script with realistic Indian freelance sample data and a clean) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 77.5 Td (  `.env.example`.) Tj ET
+0.490 0.306 0.388 rg
+BT /F1 8.5 Tf 48 30 Td (Invoicely Prompt Reference  |  Page 2 of 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000408 00000 n 
+0000005556 00000 n 
+0000005692 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+11317
+%%EOF

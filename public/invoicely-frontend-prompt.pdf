@@ -1,0 +1,174 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5468 >>
+stream
+0.745 0.094 0.365 rg
+48 800 499 3 re f
+0.165 0.063 0.114 rg
+BT /F2 18 Tf 48 770 Td (Invoicely -- Frontend Build Prompt) Tj ET
+0.490 0.306 0.388 rg
+BT /F1 10 Tf 48 753 Td (Complete UI, theme, transparent-math, and localStorage specification) Tj ET
+0.96 0.82 0.89 RG 0.8 w
+48 740 m 547 740 l S
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 718.0 Td (Build a clean, browser-saved freelancer invoicing web app called "Invoicely" with a) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 703.5 Td (pink-and-white theme \("Invoicely -- Simple invoices for freelancers"\).) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 677.0 Td (Design & Theme:) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 661.0 Td (- Pink-and-white palette: soft blush-white page canvas \(#FFF8FB\), pure white cards and) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 646.5 Td (  top navigation bar \(#FFFFFF\), rose-tinted hairline borders \(#F5D0E2\), soft rose muted) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 632.0 Td (  surfaces \(#FCE7F3\), deep rose-pink hero banner and primary accent \(#BE185D\), and deep) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 617.5 Td (  plum-charcoal text \(#2A101D\).) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 603.0 Td (- Typography: Plus Jakarta Sans for headings, DM Sans for body text, and JetBrains Mono) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 588.5 Td (  with tabular numerals for invoice numbers, dates, quantities, and monetary amounts.) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 574.0 Td (- Semantic status styling: green for Paid, bright yellow \(#EAB308\) for Pending \(both the) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 559.5 Td (  Dashboard Pending stat total and Pending status indicators\), crimson for Overdue, and) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 545.0 Td (  muted plum for Draft, each paired with an icon and text label.) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 530.5 Td (- Top Navigation Bar: sticky white single-row header with the "Invoicely" wordmark on) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 516.0 Td (  the left, 4 text navigation links \("Dashboard", "Invoices", "Clients", "My Profile"\)) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 501.5 Td (  on the right \(no desktop "New invoice" button in the header\), and a mobile menu drawer) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 487.0 Td (  on small screens.) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 460.5 Td (Currency & Math Rules:) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 444.5 Td (- Store all money values as integer paise and format in Indian Rupees \(INR / Rs., en-IN) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 430.0 Td (  numbering with 2 decimal places\).) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 415.5 Td (- Auto-compute effective status so any "Pending" invoice whose due date is in the past) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 401.0 Td (  automatically shows as "Overdue".) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 386.5 Td (- Show transparent math everywhere: per-item calculation \(quantity x unit rate = line) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 372.0 Td (  total\), subtotal, discount, taxable base, GST percentage calculation, Grand Total, and) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 357.5 Td (  Grand Total in Indian Rupee words \(Lakhs/Crores\).) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 331.0 Td (Pages & Features \(persisted in localStorage with pre-seeded sample data\):) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 311.0 Td (1. Dashboard \(/\):) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 295.0 Td (   - Deep rose-pink hero banner: "Invoice in under a minute." / "Every total shown with) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 280.5 Td (     its math. Print-ready on A4. Saved right in your browser." with "New invoice") Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 266.0 Td (     \(white secondary button\) and "Clients \(count\)" \(outline button\).) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 251.5 Td (   - 3-column summary cards for Paid \(green\), Pending \(yellow\), and Overdue \(red\)) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 237.0 Td (     totals.) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 222.5 Td (   - "Recent invoices" card showing the 5 most recent invoices with invoice number,) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 208.0 Td (     client name, date, total, and status indicator, plus a "View all" link.) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 189.5 Td (2. Invoices \(/invoices\):) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 173.5 Td (   - Search bar \(by invoice number, client, or date\), status filter tabs \(All, Paid,) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 159.0 Td (     Pending, Overdue, Draft\) with counts, filtered total summary, and table with inline) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 144.5 Td (     actions to Mark Paid, View/Print A4, Duplicate, or Delete \(with inline) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 130.0 Td (     confirmation\).) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 111.5 Td (3. Invoice Editor \(/invoices/new and /invoices/:id/edit\):) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 95.5 Td (   - Form for invoice number \(auto-incremented\), issue/due dates, client selector \(plus) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 81.0 Td (     inline quick-add client\), status, dynamic line items, discount in INR, GST rate) Tj ET
+0.490 0.306 0.388 rg
+BT /F1 8.5 Tf 48 30 Td (Invoicely Prompt Reference  |  Page 1 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2053 >>
+stream
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 786.0 Td (     presets \(0%, 5%, 12%, 18%, or custom\), and payment notes.) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 771.5 Td (   - Sticky "Transparent math" live summary panel updating every calculation step as you) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 757.0 Td (     type.) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 738.5 Td (4. Invoice Detail & A4 Print View \(/invoices/:id\):) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 722.5 Td (   - Action toolbar \(Mark paid/pending, Edit, Duplicate, Delete, and "Print / Save A4) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 708.0 Td (     PDF" triggering window.print\(\)\), transparent math audit strip, and an A4) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 693.5 Td (     print-ready invoice sheet with @media print CSS that hides app chrome when) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 679.0 Td (     printing.) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 660.5 Td (5. Clients \(/clients\):) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 644.5 Td (   - Searchable client directory showing GSTIN, contact info, invoice count, Paid total,) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 630.0 Td (     Due total, add/edit client modal, delete confirmation, and a "New invoice for) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 615.5 Td (     client" shortcut.) Tj ET
+0.745 0.094 0.365 rg
+BT /F2 11 Tf 48 597.0 Td (6. My Profile \(/profile\):) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 581.0 Td (   - Freelancer/sender business settings \(business name, billing email, phone,) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 566.5 Td (     GSTIN/PAN, office address, UPI ID, bank name, account number, IFSC, invoice prefix,) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 552.0 Td (     default GST%, and default payment notes\) plus JSON backup export/import, restore) Tj ET
+0.165 0.063 0.114 rg
+BT /F1 9.5 Tf 48 537.5 Td (     sample data, and clear all records.) Tj ET
+0.490 0.306 0.388 rg
+BT /F1 8.5 Tf 48 30 Td (Invoicely Prompt Reference  |  Page 2 of 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000408 00000 n 
+0000005927 00000 n 
+0000006063 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+8167
+%%EOF
